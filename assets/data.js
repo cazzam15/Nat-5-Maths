@@ -110,7 +110,7 @@ const TOPICS={
     {q:"Angle in a semicircle is always?",a:"90",level:1,hint:"Thales' theorem.",explain:"90° — Thales' theorem."},
     {q:"Two tangents from external point. One=7cm. Other?",a:"7",level:1,hint:"Tangents from same point are equal.",explain:"Both=7cm."},
     {q:"Chord=16cm, r=10cm. Distance centre→chord?",a:"6",level:2,hint:"Perp bisects chord. Pythagoras: √(r²−(½chord)²)",explain:"√(100−64)=6"},
-    {q:"Arc: r=9, θ=60°. Arc length? (2dp)",a:"9.42",level:2,hint:"Arc=(θ/360)×2πr",explain:"3π≈9.42"},
+    {q:"Arc: r=15, θ=72°. Arc length? (2dp)",a:"18.85",level:2,hint:"Arc=(θ/360)×2πr",explain:"(1/5)×30π=6π≈18.85"},
     {q:"Sector: r=5, θ=120°. Area? (2dp)",a:"26.18",level:2,hint:"Area=(θ/360)×πr²",explain:"(1/3)×25π≈26.18"},
   ]},
   standardform:{name:"Standard Form & Rounding",icon:"🔬",calc:false,questions:[

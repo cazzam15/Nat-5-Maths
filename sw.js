@@ -1,10 +1,10 @@
-const CACHE_NAME = 'nat5maths-v9';
+const CACHE_NAME = 'nat5maths-v10';
 const ASSETS = [
   '/',
   '/index.html',
-  '/assets/styles.css?v=9',
-  '/assets/data.js?v=9',
-  '/assets/app.js?v=9',
+  '/assets/styles.css?v=10',
+  '/assets/data.js?v=10',
+  '/assets/app.js?v=10',
   '/manifest.json',
   '/icon-192.png',
   '/icon-512.png'
